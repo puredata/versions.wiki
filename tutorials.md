@@ -1,4 +1,3 @@
-pd tutorials:
 ***
 be careful with the volume when you open new patches. have fun.
 
