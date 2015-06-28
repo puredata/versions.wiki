@@ -1,2 +1,2 @@
-Welcome to the versions wiki!
-[Software by Miller Puckette](http://msp.ucsd.edu/software.html)
+pd versions wiki
+[http://msp.ucsd.edu/software.html](http://msp.ucsd.edu/software.html)
